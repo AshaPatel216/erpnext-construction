@@ -5,6 +5,16 @@ app_description = "Construction Management Customizations"
 app_email = "asha@promactinfo.com"
 app_license = "mit"
 
+doctype_js = {
+    "Construction Project": "public/js/construction_project.js"
+}
+
+doc_events = {
+    "Daily Site Progress Log": {
+        "validate": "construction_app.api.daily_site_progress.validate_progress"
+    }
+}
+
 # Apps
 # ------------------
 
